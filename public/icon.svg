@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DC143C" />
+      <stop offset="100%" stop-color="#003893" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082" />
+      <stop offset="100%" stop-color="#FFB300" />
+    </linearGradient>
+  </defs>
+  <!-- Background with rounded squircles -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  
+  <!-- Subtle Grid Lines (Land Survey / Plot) -->
+  <g stroke="rgba(255,255,255,0.15)" stroke-width="4" stroke-dasharray="8 8">
+    <line x1="96" y1="96" x2="416" y2="96" />
+    <line x1="96" y1="200" x2="416" y2="200" />
+    <line x1="96" y1="312" x2="416" y2="312" />
+    <line x1="96" y1="416" x2="416" y2="416" />
+    <line x1="96" y1="96" x2="96" y2="416" />
+    <line x1="200" y1="96" x2="200" y2="416" />
+    <line x1="312" y1="96" x2="312" y2="416" />
+    <line x1="416" y1="96" x2="416" y2="416" />
+  </g>
+
+  <!-- Himalayan Peaks Outline -->
+  <path d="M120 340 L210 210 L280 290 L340 180 L420 340 Z" fill="rgba(255,255,255,0.25)" />
+  <path d="M190 340 L260 230 L320 310 L370 240 L410 340 Z" fill="rgba(255,255,255,0.4)" />
+
+  <!-- Center Cadastral Land Plot / Emblem -->
+  <rect x="186" y="186" width="140" height="140" rx="24" fill="#FFFFFF" stroke="url(#goldGrad)" stroke-width="10" />
+  
+  <!-- Arrows and Compass / Converter -->
+  <g fill="none" stroke="#DC143C" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M226 236 L286 236 M270 220 L286 236 L270 252" />
+    <path d="M286 276 L226 276 M242 260 L226 276 L242 292" />
+  </g>
+</svg>

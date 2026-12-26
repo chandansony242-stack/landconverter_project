@@ -1,0 +1,6 @@
+{
+  "name": "Nepal Land Converter & Valuation",
+  "description": "Professional Material 3 Nepalese land measurement converter, property valuation, and budget calculator with full Ropani-Aana-Paisa-Daam, Bigha-Kattha-Dhur, and international units support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

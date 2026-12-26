@@ -1,0 +1,13 @@
+{
+  "appId": "com.nepalland.converter",
+  "appName": "Nepal Land Converter",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#DC143C",
+    "allowMixedContent": false,
+    "captureInput": true
+  }
+}
